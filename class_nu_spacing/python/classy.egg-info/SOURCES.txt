@@ -1,0 +1,8 @@
+README
+setup.py
+/rds/user/wnd22/hpc-work/Will_CPT/CMB_CLASS_integer/class_nu_spacing/python/../python/classy.cpp
+/rds/user/wnd22/hpc-work/Will_CPT/CMB_CLASS_integer/class_nu_spacing/python/../python/classy.pyx
+classy.egg-info/PKG-INFO
+classy.egg-info/SOURCES.txt
+classy.egg-info/dependency_links.txt
+classy.egg-info/top_level.txt
